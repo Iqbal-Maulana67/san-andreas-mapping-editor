@@ -1,10 +1,22 @@
 # San Andreas Mapping Editor
 
-Editor mapping berbasis web untuk membuat map interior server SA-MP/open.mp. Proyek masih pada tahap penyiapan data katalog. Aplikasi editornya belum dibuat.
+Editor mapping berbasis web untuk membuat map interior server SA-MP/open.mp. Saat ini tersedia katalog model dan prototipe antarmuka interaktif; aplikasi editor dengan framework belum dibuat.
 
 ## Arah aplikasi
 
 Stack yang direncanakan: Vite, React, TypeScript, React Three Fiber/Three.js, dan Zustand. Alur pertama yang dituju adalah mencari model, menempatkan objek dalam viewport 3D, menyimpan proyek sebagai JSON, lalu mengekspor Pawn `CreateDynamicObject`. Rincian arsitektur dan aturan kontribusi ada di [AGENTS.md](AGENTS.md).
+
+## Lihat prototipe desain
+
+Jalankan dari root repository:
+
+```bash
+node prototype/serve.mjs
+```
+
+Buka `http://127.0.0.1:4173/` di browser. Prototipe memakai HTML/CSS/JavaScript tanpa package tambahan, membaca katalog asli, dan menyediakan alur pencarian, penempatan objek di denah, inspector, serta simpan/impor JSON. Denah dan contoh ekspor Pawn belum mewakili implementasi SA-MP final. Lihat [catatan desain prototipe](prototype/DESIGN.md).
+
+![Tampilan desktop prototipe Interior Studio](prototype/preview.png)
 
 ## Katalog objek
 
@@ -37,6 +49,6 @@ node scripts/scrape-prineside.mjs
 
 ## Status repository
 
-Repo ini berisi panduan pengembangan, scraper, dan katalog objek. Belum ada `package.json` atau perintah menjalankan aplikasi; langkah berikutnya adalah membuat scaffold editor sesuai [AGENTS.md](AGENTS.md).
+Repo ini berisi panduan pengembangan, scraper, katalog objek, dan prototipe desain. Belum ada `package.json`; langkah berikutnya adalah membuat scaffold editor sesuai [AGENTS.md](AGENTS.md) setelah desain ditinjau.
 
 Sumber data: [Prineside DevTools](https://dev.prineside.com/en/gtasa_samp_model_id/), © Prineside dan therainycat. Atribusi ini juga berlaku untuk URL gambar dan halaman detail yang tercatat dalam dataset.
